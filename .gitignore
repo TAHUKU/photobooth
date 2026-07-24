@@ -1,0 +1,37 @@
+# Mengabaikan file rahasia Google API
+config/credentials.json
+config/token.json
+
+# Mengabaikan folder virtual environment
+.venv/
+venv/
+env/
+
+# Mengabaikan foto lokal hasil jepretan
+assets/captures/*
+!assets/captures/.gitkeep
+
+# Mengabaikan folder hasil build PyInstaller
+dist/
+build/
+*.spec
+
+# Mengabaikan cache Python
+__pycache__/
+*.pyc
+# Mengabaikan kredensial & token Google
+config/credentials.json
+config/token.json
+backup.json
+
+# Mengabaikan file duplikat/cadangan
+*copy*
+
+# Mengabaikan hasil foto lokal
+assets/captures/*
+!assets/captures/.gitkeep
+
+# Mengabaikan Virtual Environment & Cache
+.venv/
+__pycache__/
+*.pyc
